@@ -49,7 +49,7 @@ fn log_relation_sizes(facts: &HashMap<String, Vec<Vec<Value>>>) {
 }
 
 /// True for relations a frozen state (`snapshot`) or a `Diff` should not
-/// see: the interpreter's GroupBy scratch space (`$temp_grp_0`; the DD
+/// see: the interpreter's GroupBy scratch space (`$temp_grp_*`; the DD
 /// backend has none).
 pub(crate) fn is_scratch_relation(name: &str) -> bool {
     name.starts_with('$')
@@ -1805,7 +1805,7 @@ mod tests {
 
         let mut failures: Vec<String> = Vec::new();
         for rel in &all_rels {
-            // Skip planner-internal temp relations (e.g. $temp_grp_0).
+            // Skip planner-internal temp relations (e.g. $temp_grp_r0_0).
             // The interpreter materialises these as a side-effect of GroupBy
             // planning; the DD backend inlines them and never exposes them.
             if rel.starts_with('$') {

@@ -197,11 +197,6 @@ Known upstream `mangle-rs` bugs, deliberately not patched here:
   fn:count expects at least one argument"). mangle-go is the reverse: it
   declares `fn:count` with arity 0 and rejects `fn:count(X)`. No form works
   on both, so rules here write `fn:count(X)` with a body variable.
-- In the interpreter only, every GroupBy rule copies its body rows into the
-  same temp relation (`$temp_grp_0`), even across strata. When two GroupBy
-  rules read different relations, one picks up the other's rows (wrong
-  counts and sums, extra groups) or loses its output entirely. So
-  `rules/k8s_summary.mg` keeps a single GroupBy rule.
 - The interpreter indexes a struct-valued column by its field count alone
   (`value_to_index_key` in `mangle-interpreter`), so a lookup keyed on a
   struct (e.g. a PolicyRule `Rule`) returns nearly every row. Results stay

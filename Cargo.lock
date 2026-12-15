@@ -1537,7 +1537,7 @@ checksum = "f9f8bd3e56ce4dfc153cf470fffbfa98c7620958b312ca5c3a4b8d5181fd13c6"
 [[package]]
 name = "mangle-analysis"
 version = "0.10.0"
-source = "git+https://codeberg.org/TauCeti/mangle-rs?rev=3ce2b034dda232d5a160b49bfc6b9a56fbe39087#3ce2b034dda232d5a160b49bfc6b9a56fbe39087"
+source = "git+https://codeberg.org/TauCeti/mangle-rs?rev=7134d19b245b7cabdedc27c043c65e76b29fbc28#7134d19b245b7cabdedc27c043c65e76b29fbc28"
 dependencies = [
  "anyhow",
  "googletest",
@@ -1550,7 +1550,7 @@ dependencies = [
 [[package]]
 name = "mangle-ast"
 version = "0.10.0"
-source = "git+https://codeberg.org/TauCeti/mangle-rs?rev=3ce2b034dda232d5a160b49bfc6b9a56fbe39087#3ce2b034dda232d5a160b49bfc6b9a56fbe39087"
+source = "git+https://codeberg.org/TauCeti/mangle-rs?rev=7134d19b245b7cabdedc27c043c65e76b29fbc28#7134d19b245b7cabdedc27c043c65e76b29fbc28"
 dependencies = [
  "bumpalo",
  "googletest",
@@ -1560,7 +1560,7 @@ dependencies = [
 [[package]]
 name = "mangle-codegen"
 version = "0.10.0"
-source = "git+https://codeberg.org/TauCeti/mangle-rs?rev=3ce2b034dda232d5a160b49bfc6b9a56fbe39087#3ce2b034dda232d5a160b49bfc6b9a56fbe39087"
+source = "git+https://codeberg.org/TauCeti/mangle-rs?rev=7134d19b245b7cabdedc27c043c65e76b29fbc28#7134d19b245b7cabdedc27c043c65e76b29fbc28"
 dependencies = [
  "anyhow",
  "mangle-analysis",
@@ -1573,7 +1573,7 @@ dependencies = [
 [[package]]
 name = "mangle-common"
 version = "0.10.0"
-source = "git+https://codeberg.org/TauCeti/mangle-rs?rev=3ce2b034dda232d5a160b49bfc6b9a56fbe39087#3ce2b034dda232d5a160b49bfc6b9a56fbe39087"
+source = "git+https://codeberg.org/TauCeti/mangle-rs?rev=7134d19b245b7cabdedc27c043c65e76b29fbc28#7134d19b245b7cabdedc27c043c65e76b29fbc28"
 dependencies = [
  "anyhow",
  "mangle-ast",
@@ -1583,7 +1583,7 @@ dependencies = [
 [[package]]
 name = "mangle-driver"
 version = "0.10.0"
-source = "git+https://codeberg.org/TauCeti/mangle-rs?rev=3ce2b034dda232d5a160b49bfc6b9a56fbe39087#3ce2b034dda232d5a160b49bfc6b9a56fbe39087"
+source = "git+https://codeberg.org/TauCeti/mangle-rs?rev=7134d19b245b7cabdedc27c043c65e76b29fbc28#7134d19b245b7cabdedc27c043c65e76b29fbc28"
 dependencies = [
  "anyhow",
  "mangle-analysis",
@@ -1598,7 +1598,7 @@ dependencies = [
 [[package]]
 name = "mangle-interpreter"
 version = "0.10.0"
-source = "git+https://codeberg.org/TauCeti/mangle-rs?rev=3ce2b034dda232d5a160b49bfc6b9a56fbe39087#3ce2b034dda232d5a160b49bfc6b9a56fbe39087"
+source = "git+https://codeberg.org/TauCeti/mangle-rs?rev=7134d19b245b7cabdedc27c043c65e76b29fbc28#7134d19b245b7cabdedc27c043c65e76b29fbc28"
 dependencies = [
  "anyhow",
  "mangle-ast",
@@ -1609,12 +1609,12 @@ dependencies = [
 [[package]]
 name = "mangle-ir"
 version = "0.10.0"
-source = "git+https://codeberg.org/TauCeti/mangle-rs?rev=3ce2b034dda232d5a160b49bfc6b9a56fbe39087#3ce2b034dda232d5a160b49bfc6b9a56fbe39087"
+source = "git+https://codeberg.org/TauCeti/mangle-rs?rev=7134d19b245b7cabdedc27c043c65e76b29fbc28#7134d19b245b7cabdedc27c043c65e76b29fbc28"
 
 [[package]]
 name = "mangle-parse"
 version = "0.10.0"
-source = "git+https://codeberg.org/TauCeti/mangle-rs?rev=3ce2b034dda232d5a160b49bfc6b9a56fbe39087#3ce2b034dda232d5a160b49bfc6b9a56fbe39087"
+source = "git+https://codeberg.org/TauCeti/mangle-rs?rev=7134d19b245b7cabdedc27c043c65e76b29fbc28#7134d19b245b7cabdedc27c043c65e76b29fbc28"
 dependencies = [
  "anyhow",
  "googletest",
