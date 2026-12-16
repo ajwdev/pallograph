@@ -138,6 +138,28 @@ fn aggregate_count() {
 }
 
 #[test]
+fn aggregate_two_groupby_rules() {
+    // The interpreter stages each GroupBy rule's body rows in a temp
+    // relation. Before mangle-rs 7134d19 every rule got the same name,
+    // `$temp_grp_0`, so `cnt` and `tags` each grouped the other's rows too.
+    let e = edb(&[
+        ("item", vec![s("a"), n(1)]),
+        ("item", vec![s("a"), n(2)]),
+        ("item", vec![s("b"), n(3)]),
+        ("tag", vec![s("x"), n(1)]),
+        ("tag", vec![s("y"), n(2)]),
+    ]);
+    assert_parity(
+        "two_groupby",
+        &e,
+        "Decl item(Cat, Val).\nDecl tag(Tag, Val).\n\
+         Decl cnt(Cat, N).\nDecl tags(Tag, N).\n\
+         cnt(Cat, N) :- item(Cat, Val) |> do fn:group_by(Cat), let N = fn:count(Val).\n\
+         tags(Tag, N) :- tag(Tag, Val) |> do fn:group_by(Tag), let N = fn:count(Val).",
+    );
+}
+
+#[test]
 fn aggregate_sum() {
     let e = edb(&[
         ("item", vec![s("a"), n(10)]),

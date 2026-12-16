@@ -11,19 +11,19 @@ inherits = "release"
 debug = true
 
 [build-dependencies]
-mangle-ast    = { git = "https://codeberg.org/TauCeti/mangle-rs", rev = "3ce2b034dda232d5a160b49bfc6b9a56fbe39087" }
-mangle-driver = { git = "https://codeberg.org/TauCeti/mangle-rs", rev = "3ce2b034dda232d5a160b49bfc6b9a56fbe39087" }
-mangle-parse  = { git = "https://codeberg.org/TauCeti/mangle-rs", rev = "3ce2b034dda232d5a160b49bfc6b9a56fbe39087" }
+mangle-ast    = { git = "https://codeberg.org/TauCeti/mangle-rs", rev = "7134d19b245b7cabdedc27c043c65e76b29fbc28" }
+mangle-driver = { git = "https://codeberg.org/TauCeti/mangle-rs", rev = "7134d19b245b7cabdedc27c043c65e76b29fbc28" }
+mangle-parse  = { git = "https://codeberg.org/TauCeti/mangle-rs", rev = "7134d19b245b7cabdedc27c043c65e76b29fbc28" }
 glob          = "0.3"
 
 [dependencies]
-mangle-ast         = { git = "https://codeberg.org/TauCeti/mangle-rs", rev = "3ce2b034dda232d5a160b49bfc6b9a56fbe39087" }
-mangle-parse       = { git = "https://codeberg.org/TauCeti/mangle-rs", rev = "3ce2b034dda232d5a160b49bfc6b9a56fbe39087" }
-mangle-common      = { git = "https://codeberg.org/TauCeti/mangle-rs", rev = "3ce2b034dda232d5a160b49bfc6b9a56fbe39087" }
-mangle-driver      = { git = "https://codeberg.org/TauCeti/mangle-rs", rev = "3ce2b034dda232d5a160b49bfc6b9a56fbe39087" }
-mangle-interpreter = { git = "https://codeberg.org/TauCeti/mangle-rs", rev = "3ce2b034dda232d5a160b49bfc6b9a56fbe39087" }
-mangle-analysis    = { git = "https://codeberg.org/TauCeti/mangle-rs", rev = "3ce2b034dda232d5a160b49bfc6b9a56fbe39087" }
-mangle-ir          = { git = "https://codeberg.org/TauCeti/mangle-rs", rev = "3ce2b034dda232d5a160b49bfc6b9a56fbe39087" }
+mangle-ast         = { git = "https://codeberg.org/TauCeti/mangle-rs", rev = "7134d19b245b7cabdedc27c043c65e76b29fbc28" }
+mangle-parse       = { git = "https://codeberg.org/TauCeti/mangle-rs", rev = "7134d19b245b7cabdedc27c043c65e76b29fbc28" }
+mangle-common      = { git = "https://codeberg.org/TauCeti/mangle-rs", rev = "7134d19b245b7cabdedc27c043c65e76b29fbc28" }
+mangle-driver      = { git = "https://codeberg.org/TauCeti/mangle-rs", rev = "7134d19b245b7cabdedc27c043c65e76b29fbc28" }
+mangle-interpreter = { git = "https://codeberg.org/TauCeti/mangle-rs", rev = "7134d19b245b7cabdedc27c043c65e76b29fbc28" }
+mangle-analysis    = { git = "https://codeberg.org/TauCeti/mangle-rs", rev = "7134d19b245b7cabdedc27c043c65e76b29fbc28" }
+mangle-ir          = { git = "https://codeberg.org/TauCeti/mangle-rs", rev = "7134d19b245b7cabdedc27c043c65e76b29fbc28" }
 
 serde       = { version = "1", features = ["derive", "rc"] }
 serde_json  = { version = "1", features = ["preserve_order"] }
@@ -51,7 +51,7 @@ libc = "0.2"
 [dev-dependencies]
 criterion = { version = "0.5", features = ["html_reports"] }
 # Used by integration tests (tests/) to construct `Value` fixtures.
-mangle-common = { git = "https://codeberg.org/TauCeti/mangle-rs", rev = "3ce2b034dda232d5a160b49bfc6b9a56fbe39087" }
+mangle-common = { git = "https://codeberg.org/TauCeti/mangle-rs", rev = "7134d19b245b7cabdedc27c043c65e76b29fbc28" }
 proptest = "1.12.0"
 
 [[bench]]
